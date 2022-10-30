@@ -45,5 +45,5 @@ Welcome to the mishanya-bot-project wiki!
 
 ## Исходники
 
-- https://disk.yandex.ru/i/9jF_EWvncaGFqw
-- https://disk.yandex.ru/i/MOiOz2TcNM-XVQ
+![2022-03-19 17-05-26](https://user-images.githubusercontent.com/13577066/198886190-864194d8-ead1-4fa6-8c4f-79779c1d9ac7.JPG)
+![2022-03-19 16-43-14](https://user-images.githubusercontent.com/13577066/198886195-866da999-817a-493a-b880-7b81acd1d11c.JPG)
